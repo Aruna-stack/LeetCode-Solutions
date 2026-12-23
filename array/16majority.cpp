@@ -5,7 +5,7 @@
 
 class Solution {
 public:
-    int majorityElement(vector<int>& nums) {
+    int majorityElement(vector<int>& nums) { //T.C = O(N log N), S.C = O(N)
         map<int, int> arr;
         for(int x:nums){
             arr[x]++;
